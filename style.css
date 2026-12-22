@@ -1,0 +1,38 @@
+﻿
+div{
+  height: 100px;
+  width: 100px;
+  border: 2px solid rgb(244, 177, 90);
+}
+#container{
+  height: 200px;
+  width: 600px;
+  display:flex;
+  flex-direction:row;
+}
+#box1{
+  background-color: aqua;
+  align-self:center;
+  margin-right:20px;
+  margin-left:20px;
+}
+#box2{
+  background-color:aquamarine;
+  align-self:center;
+  margin-right:20px;
+}
+#box3{
+  background-color:bisque;
+  align-self:center;
+  margin-right:20px;
+}
+#box4{
+  background-color:rgb(245, 245, 121);
+  align-self:center;
+  margin-right:20px;
+}
+#box5{
+  background-color: pink;
+  align-self:center;
+  margin-right:20px;
+}
